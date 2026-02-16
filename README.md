@@ -9,7 +9,6 @@
 🔗 **[Visit the Website](https://wash-depot.vercel.app)**  
 
 ![Wash Depot Screenshot](./src/assets/readme-img.png)  
-*(Optional: Replace this link with a screenshot from your deployed site)*  
 
 ---
 
