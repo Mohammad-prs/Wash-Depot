@@ -55,9 +55,9 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:admin@hmkam.ca" className="flex items-center gap-2 hover:text-white transition">
+                <a href="mailto:admin@washdepotlaundry.ca" className="flex items-center gap-2 hover:text-white transition">
                   <FiMail size={14} />
-                  admin@hmkam.ca
+                  admin@washdepotlaundry.ca
                 </a>
               </li>
             </ul>

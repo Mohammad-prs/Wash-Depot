@@ -33,8 +33,8 @@ const info = [
   {
     icon: <FiMail size={20} />,
     label: "Email",
-    lines: ["admin@hmkam.ca"],
-    href: "mailto:admin@hmkam.ca",
+    lines: ["admin@washdepotlaundry.ca"],
+    href: "mailto:admin@washdepotlaundry.ca",
     linkText: "Send Email →",
   },
   {

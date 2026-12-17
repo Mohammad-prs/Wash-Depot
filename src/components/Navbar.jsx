@@ -32,9 +32,9 @@ export default function Navbar() {
       <div className="bg-brandBlue text-white text-xs font-medium hidden md:block">
         <div className="max-w-7xl mx-auto flex justify-between items-center py-2 px-8">
           <div className="flex items-center gap-6">
-            <a href="mailto:admin@hmkam.ca" className="flex items-center gap-1.5 hover:text-blue-200 transition">
+            <a href="mailto:admin@washdepotlaundry.ca" className="flex items-center gap-1.5 hover:text-blue-200 transition">
               <FiMail size={13} />
-              admin@hmkam.ca
+              admin@washdepotlaundry.ca
             </a>
             <a href="tel:9057919274" className="flex items-center gap-1.5 hover:text-blue-200 transition">
               <FiPhone size={13} />
