@@ -13,7 +13,7 @@ const plans = [
   },
   {
     name: "Wash & Fold",
-    price: "$1.25",
+    price: "$1.50",
     unit: "per lb",
     desc: "Our most popular service — we wash, dry, and fold everything perfectly.",
     features: ["Drop-off & pick-up", "48-hour turnaround", "Neatly folded & bagged", "Scent-free option"],

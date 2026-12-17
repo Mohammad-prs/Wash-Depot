@@ -96,7 +96,7 @@ export default function Hero() {
           }`}
         >
           {[
-            { value: "$1.25", label: "Per lb Wash & Fold" },
+            { value: "$1.50", label: "Per lb Wash & Fold" },
             { value: "7 Days", label: "Open Every Week" },
             { value: "Same Day", label: "Service Available" },
           ].map((stat) => (

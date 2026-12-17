@@ -14,7 +14,7 @@ const services = [
     icon: "👕",
     title: "Wash & Fold",
     desc: "Drop off your laundry and let us handle the rest. Washed, dried, and neatly folded — ready for pickup.",
-    features: ["$1.25 / lb", "48-hour turnaround", "Fragrance-free option"],
+    features: ["$1.50 / lb", "48-hour turnaround", "Fragrance-free option"],
     color: "from-sky-50 to-sky-100",
     border: "border-sky-200",
     accent: "text-sky-600",
